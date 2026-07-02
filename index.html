@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twilight Memories | Luxury Newborn & Family Photography</title>
+    <meta name="description" content="Award-winning luxury photography studio specializing in newborn, baby, cake smash, milestone, and family photography. Capture your timeless moments.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" aria-label="Twilight Memories Home">
+                <span class="logo-text">Twilight Memories</span>
+                <span class="logo-sub">PHOTOGRAPHY</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#blog" class="nav-link">Blog</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay -->
+    <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+
+    <main>
+        <!-- Hero Banner -->
+        <section id="home" class="hero-section" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.45)), url('assets/hero_bg.png');">
+            <div class="container hero-container fade-in-up">
+                <span class="hero-subtitle">FINE ART PHOTOGRAPHY STUDIO</span>
+                <h1 class="hero-title">Capturing the beauty of life's first memories.</h1>
+                <p class="hero-description">Specializing in organic, luxury newborn, baby milestone, and family portraiture filled with soft light and timeless elegance.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Book a Session</a>
+                    <a href="#portfolio" class="btn btn-outline">Explore Gallery</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="scroll-dot"></span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image-wrapper reveal-left">
+                        <img src="assets/about.png" alt="Eleanor Vance, lead photographer of Twilight Memories" class="about-image" loading="lazy">
+                        <div class="about-image-backdrop"></div>
+                    </div>
+                    <div class="about-content reveal-right">
+                        <span class="section-subtitle">THE ARTIST BEHIND THE LENS</span>
+                        <h2 class="section-title">Hi, I'm Eleanor Vance</h2>
+                        <p class="about-lead">I believe in preserving the fleeting, tender, and authentic moments of early childhood and family connections.</p>
+                        <p class="about-text">Over the last decade, I have curated a photography experience that feels relaxed, natural, and premium. My approach uses soft neutral tones, organic textures, and beautiful light to create artwork that will grace your home's walls for generations.</p>
+                        <p class="about-text">From the soft scent of a sleeping newborn to the joyful giggles of a family running through golden meadows, my goal is to frame your story beautifully.</p>
+                        <div class="about-signature">
+                            <span class="sig-text">Eleanor Vance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">WHAT WE DO</span>
+                    <h2 class="section-title">Photography Services</h2>
+                    <p class="section-description">We offer tailored sessions designed around the milestones of your growing family.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1: Newborn -->
+                    <div class="service-card reveal-up" style="--delay: 100ms;">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-baby"></i>
+                        </div>
+                        <h3 class="service-title">Newborn Sessions</h3>
+                        <p class="service-text">Captured in our cozy studio within the first 14 days of life. We focus on organic poses, pure white linens, and tiny details.</p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check"></i> Cozy 3-hour studio session</li>
+                            <li><i class="fa-solid fa-check"></i> Complete access to client wardrobe</li>
+                            <li><i class="fa-solid fa-check"></i> Parent & sibling poses included</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2: Baby Portraiture -->
+                    <div class="service-card reveal-up" style="--delay: 200ms;">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-child-reaching"></i>
+                        </div>
+                        <h3 class="service-title">Baby Milestones</h3>
+                        <p class="service-text">Ideal for babies aged 3 to 9 months as they learn to push up, smile, and sit. Capturing their emerging personalities.</p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check"></i> 1-hour session</li>
+                            <li><i class="fa-solid fa-check"></i> Minimalist props and set designs</li>
+                            <li><i class="fa-solid fa-check"></i> Soft neutral backdrops</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3: Cake Smash -->
+                    <div class="service-card reveal-up" style="--delay: 300ms;">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-cake-candles"></i>
+                        </div>
+                        <h3 class="service-title">Cake Smash</h3>
+                        <p class="service-text">Celebrate their first year with a fun, minimalist cake smash. We supply an elegant cake matching our neutral aesthetic.</p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check"></i> Portrait + Smash + Bubble bath</li>
+                            <li><i class="fa-solid fa-check"></i> Organic custom-styled cake</li>
+                            <li><i class="fa-solid fa-check"></i> Splash tub photos included</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 4: Milestone -->
+                    <div class="service-card reveal-up" style="--delay: 400ms;">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-hourglass-half"></i>
+                        </div>
+                        <h3 class="service-title">Milestone Portraits</h3>
+                        <p class="service-text">For children celebrating birthdays or annual milestones. Elegant, classic studio portraits showing how they grow.</p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check"></i> 45-minute studio session</li>
+                            <li><i class="fa-solid fa-check"></i> Clean, artistic lighting</li>
+                            <li><i class="fa-solid fa-check"></i> High-resolution digital downloads</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 5: Family -->
+                    <div class="service-card reveal-up" style="--delay: 500ms;">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+                        <h3 class="service-title">Family Sessions</h3>
+                        <p class="service-text">Hosted in beautiful, sun-drenched outdoor locations during golden hour. We focus on real connections over posed looking.</p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check"></i> 90-minute sunset session</li>
+                            <li><i class="fa-solid fa-check"></i> Outfit & styling consultation</li>
+                            <li><i class="fa-solid fa-check"></i> Up to 6 family members included</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Gallery -->
+        <section id="portfolio" class="portfolio-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">OUR WORK</span>
+                    <h2 class="section-title">The Portfolio</h2>
+                    <p class="section-description">Browse our recent client galleries by selecting a category below.</p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="portfolio-filters" id="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">All Galleries</button>
+                    <button class="filter-btn" data-filter="newborn">Newborn</button>
+                    <button class="filter-btn" data-filter="baby">Baby & Milestone</button>
+                    <button class="filter-btn" data-filter="cake-smash">Cake Smash</button>
+                    <button class="filter-btn" data-filter="family">Family</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <!-- Item 1: Newborn -->
+                    <div class="portfolio-item show" data-category="newborn">
+                        <div class="portfolio-img-container">
+                            <img src="assets/newborn.png" alt="Newborn sleeping on cream wool blanket" loading="lazy">
+                            <div class="portfolio-hover-overlay">
+                                <span class="portfolio-hover-title">Baby Oliver</span>
+                                <span class="portfolio-hover-cat">Newborn Studio Session</span>
+                                <span class="portfolio-hover-view"><i class="fa-solid fa-expand"></i> View Large</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 2: Family -->
+                    <div class="portfolio-item show" data-category="family">
+                        <div class="portfolio-img-container">
+                            <img src="assets/family.png" alt="Family hugging at sunset" loading="lazy">
+                            <div class="portfolio-hover-overlay">
+                                <span class="portfolio-hover-title">The Miller Family</span>
+                                <span class="portfolio-hover-cat">Golden Hour Outdoor Session</span>
+                                <span class="portfolio-hover-view"><i class="fa-solid fa-expand"></i> View Large</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 3: Cake Smash -->
+                    <div class="portfolio-item show" data-category="cake-smash">
+                        <div class="portfolio-img-container">
+                            <img src="assets/cake_smash.png" alt="Baby milestone cake smash" loading="lazy">
+                            <div class="portfolio-hover-overlay">
+                                <span class="portfolio-hover-title">Mia's First Birthday</span>
+                                <span class="portfolio-hover-cat">Minimalist Cake Smash</span>
+                                <span class="portfolio-hover-view"><i class="fa-solid fa-expand"></i> View Large</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 4: Newborn -->
+                    <div class="portfolio-item show" data-category="newborn">
+                        <div class="portfolio-img-container">
+                            <img src="assets/newborn.png" alt="Sleeping newborn baby detail" loading="lazy">
+                            <div class="portfolio-hover-overlay">
+                                <span class="portfolio-hover-title">Baby Chloe Details</span>
+                                <span class="portfolio-hover-cat">Newborn Studio Session</span>
+                                <span class="portfolio-hover-view"><i class="fa-solid fa-expand"></i> View Large</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 5: Baby -->
+                    <div class="portfolio-item show" data-category="baby">
+                        <div class="portfolio-img-container">
+                            <img src="assets/about.png" alt="Baby milestone sitting session" loading="lazy">
+                            <div class="portfolio-hover-overlay">
+                                <span class="portfolio-hover-title">Leo's Sitter Session</span>
+                                <span class="portfolio-hover-cat">Baby Milestone Session</span>
+                                <span class="portfolio-hover-view"><i class="fa-solid fa-expand"></i> View Large</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 6: Family -->
+                    <div class="portfolio-item show" data-category="family">
+                        <div class="portfolio-img-container">
+                            <img src="assets/family.png" alt="Parents holding hands with baby in field" loading="lazy">
+                            <div class="portfolio-hover-overlay">
+                                <span class="portfolio-hover-title">The Henderson Family</span>
+                                <span class="portfolio-hover-cat">Outdoor Lifestyle Session</span>
+                                <span class="portfolio-hover-view"><i class="fa-solid fa-expand"></i> View Large</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox"><i class="fa-solid fa-xmark"></i></button>
+            <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous Image"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="lightbox-next" id="lightbox-next" aria-label="Next Image"><i class="fa-solid fa-chevron-right"></i></button>
+            <div class="lightbox-content">
+                <img src="" id="lightbox-img" alt="">
+                <div class="lightbox-caption" id="lightbox-caption"></div>
+            </div>
+        </div>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">INVESTMENT</span>
+                    <h2 class="section-title">Pricing & Packages</h2>
+                    <p class="section-description">Honest pricing for beautiful, tangible artwork and digital keepsakes.</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- Package 1 -->
+                    <div class="pricing-card reveal-up" style="--delay: 100ms;">
+                        <div class="pricing-badge">STUDIO FAVORITE</div>
+                        <div class="pricing-header">
+                            <h3 class="pricing-name">The Portrait Experience</h3>
+                            <div class="pricing-price">$550</div>
+                            <p class="pricing-desc">Perfect for baby milestones, sitter sessions, and cake smashes.</p>
+                        </div>
+                        <div class="pricing-body">
+                            <ul class="pricing-features">
+                                <li><i class="fa-solid fa-check"></i> Up to 60 minutes of session time</li>
+                                <li><i class="fa-solid fa-check"></i> Minimalist prop styling</li>
+                                <li><i class="fa-solid fa-check"></i> 15 fully retouched digital images</li>
+                                <li><i class="fa-solid fa-check"></i> Private online viewing gallery</li>
+                                <li><i class="fa-solid fa-check"></i> $50 print product credit</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <a href="#contact" class="btn btn-outline btn-full">Select Package</a>
+                        </div>
+                    </div>
+
+                    <!-- Package 2 (Highlighted) -->
+                    <div class="pricing-card featured reveal-up" style="--delay: 200ms;">
+                        <div class="pricing-badge">SIGNATURE</div>
+                        <div class="pricing-header">
+                            <h3 class="pricing-name">The Heirloom Newborn</h3>
+                            <div class="pricing-price">$750</div>
+                            <p class="pricing-desc">Our flagship newborn experience capturing every early detail.</p>
+                        </div>
+                        <div class="pricing-body">
+                            <ul class="pricing-features">
+                                <li><i class="fa-solid fa-check"></i> Up to 3 hours of session time</li>
+                                <li><i class="fa-solid fa-check"></i> Family & sibling setups included</li>
+                                <li><i class="fa-solid fa-check"></i> 25 fully retouched digital images</li>
+                                <li><i class="fa-solid fa-check"></i> Luxury wardrobe client styling</li>
+                                <li><i class="fa-solid fa-check"></i> Fine art keepsake wooden box</li>
+                                <li><i class="fa-solid fa-check"></i> $100 print product credit</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <a href="#contact" class="btn btn-primary btn-full">Book Signature Package</a>
+                        </div>
+                    </div>
+
+                    <!-- Package 3 -->
+                    <div class="pricing-card reveal-up" style="--delay: 300ms;">
+                        <div class="pricing-badge">OUTDOOR</div>
+                        <div class="pricing-header">
+                            <h3 class="pricing-name">The Golden Family</h3>
+                            <div class="pricing-price">$650</div>
+                            <p class="pricing-desc">Beautiful sunset lifestyle session for families up to 6 members.</p>
+                        </div>
+                        <div class="pricing-body">
+                            <ul class="pricing-features">
+                                <li><i class="fa-solid fa-check"></i> 90-minute sunset session</li>
+                                <li><i class="fa-solid fa-check"></i> Stunning natural backdrop locations</li>
+                                <li><i class="fa-solid fa-check"></i> 20 fully retouched digital images</li>
+                                <li><i class="fa-solid fa-check"></i> Styling guide and consultation</li>
+                                <li><i class="fa-solid fa-check"></i> Print release for personal use</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <a href="#contact" class="btn btn-outline btn-full">Select Package</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">TESTIMONIALS</span>
+                    <h2 class="section-title">Kind Words</h2>
+                    <p class="section-description">Read reviews and stories shared by our wonderful photography clients.</p>
+                </div>
+
+                <div class="testimonials-slider-container">
+                    <div class="testimonials-slider" id="testimonials-slider">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-content">
+                                <div class="testimonial-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <blockquote class="testimonial-quote">
+                                    "Eleanor was an absolute dream to work with. She made us feel so comfortable in her cozy studio, and her patience with our newborn was incredible. The pictures are absolutely stunning and grace our living room wall now."
+                                </blockquote>
+                                <div class="testimonial-author">
+                                    <span class="author-name">Sarah & Michael J.</span>
+                                    <span class="author-info">Newborn & Milestone Clients</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <div class="testimonial-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <blockquote class="testimonial-quote">
+                                    "Our family sunset session was everything we hoped for and more. Eleanor was so gentle and playful with our toddlers, capturing genuine smiles rather than forced poses. We will treasure these memories forever."
+                                </blockquote>
+                                <div class="testimonial-author">
+                                    <span class="author-name">Emily K.</span>
+                                    <span class="author-info">Family Session Client</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <div class="testimonial-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <blockquote class="testimonial-quote">
+                                    "We did the Cake Smash for our son's first birthday and it was the highlight of the year. The minimal setups really highlight the baby, and the custom organic cake was beautiful. Highly recommend Eleanor!"
+                                </blockquote>
+                                <div class="testimonial-author">
+                                    <span class="author-name">David & Priya L.</span>
+                                    <span class="author-info">Cake Smash & Sitter Clients</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slider Controls -->
+                    <div class="slider-controls">
+                        <button class="slider-control-btn" id="prev-slide" aria-label="Previous Testimonial">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                        <div class="slider-dots" id="slider-dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        <button class="slider-control-btn" id="next-slide" aria-label="Next Testimonial">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">COMMON QUESTIONS</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-description">Find answers to general inquiries about our luxury photography sessions.</p>
+                </div>
+
+                <div class="faq-container">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>When is the best time to book a newborn session?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>It is best to book during your second or third trimester. We will put your estimated due date on our calendar. Once baby arrives, you notify us, and we finalize the exact studio session date within the first 14 days of life.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Do you provide props, outfits, and styling support?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, absolutely! We curate a high-end studio wardrobe for moms, babies, and young kids in beautiful neutral tones. We provide all organic fabrics, wraps, minimalist headbands, and wooden/vintage props, so you don't have to stress about bringing anything.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What happens if my child is fussy or uncooperative?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>As parents ourselves, we are extremely patient. Newborn sessions are up to 3 hours long to allow plenty of time for feeding, changing, and soothing baby to sleep. For toddlers, we play games and keep sessions relaxed and active rather than forcing them to stare at a camera.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How long does it take to receive the final photos?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Your online soft-proofing gallery is delivered within 10 business days of your session. Once you select your favorite images, the final hand-retouched, high-resolution digital files will be ready to download within 2 to 3 weeks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="blog-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">THE JOURNAL</span>
+                    <h2 class="section-title">From the Blog</h2>
+                    <p class="section-description">Tips, inspirations, and behind-the-scenes stories from the studio.</p>
+                </div>
+
+                <div class="blog-grid">
+                    <!-- Post 1 -->
+                    <article class="blog-card reveal-up" style="--delay: 100ms;">
+                        <div class="blog-img-container">
+                            <img src="assets/newborn.png" alt="Sleeping baby detail close-up" loading="lazy">
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">June 24, 2026</span>
+                                <span class="blog-dot"></span>
+                                <span class="blog-category">Tips</span>
+                            </div>
+                            <h3 class="blog-card-title"><a href="#">How to Prepare for Your Newborn Studio Session</a></h3>
+                            <p class="blog-card-excerpt">Tips on feeding, clothing, and keeping your little one comfortable for beautiful, stress-free photographs.</p>
+                            <a href="#" class="blog-read-more">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Post 2 -->
+                    <article class="blog-card reveal-up" style="--delay: 200ms;">
+                        <div class="blog-img-container">
+                            <img src="assets/family.png" alt="Outdoor family session color palette" loading="lazy">
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">May 15, 2026</span>
+                                <span class="blog-dot"></span>
+                                <span class="blog-category">Styling</span>
+                            </div>
+                            <h3 class="blog-card-title"><a href="#">Selecting the Perfect Outfits for Family Sunset Portraits</a></h3>
+                            <p class="blog-card-excerpt">Our complete styling guide on coordinating colors, fabrics, and textures for timeless outdoor family art.</p>
+                            <a href="#" class="blog-read-more">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Post 3 -->
+                    <article class="blog-card reveal-up" style="--delay: 300ms;">
+                        <div class="blog-img-container">
+                            <img src="assets/cake_smash.png" alt="Elegant minimalist cake smash setup" loading="lazy">
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">April 08, 2026</span>
+                                <span class="blog-dot"></span>
+                                <span class="blog-category">Trends</span>
+                            </div>
+                            <h3 class="blog-card-title"><a href="#">Why We Love Minimalist Cake Smash Sessions</a></h3>
+                            <p class="blog-card-excerpt">How stripping away busy backgrounds allows your baby's true expression and details to take center stage.</p>
+                            <a href="#" class="blog-read-more">Read More <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Grid Section -->
+        <section class="instagram-section">
+            <div class="container text-center">
+                <a href="#" class="instagram-link" target="_blank" rel="noopener noreferrer">
+                    <span class="instagram-handle"><i class="fa-brands fa-instagram"></i> @twilightmemoriesphoto</span>
+                </a>
+            </div>
+            <div class="instagram-grid">
+                <div class="insta-item">
+                    <img src="assets/newborn.png" alt="Instagram Newborn Photo" loading="lazy">
+                    <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="assets/family.png" alt="Instagram Family Photo" loading="lazy">
+                    <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="assets/cake_smash.png" alt="Instagram Cake Smash Photo" loading="lazy">
+                    <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="assets/newborn.png" alt="Instagram Baby Photo" loading="lazy">
+                    <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="assets/family.png" alt="Instagram Outdoor Photo" loading="lazy">
+                    <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+                <div class="insta-item">
+                    <img src="assets/cake_smash.png" alt="Instagram Birthday Photo" loading="lazy">
+                    <div class="insta-hover"><i class="fa-brands fa-instagram"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Newsletter Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Details & Map -->
+                    <div class="contact-info-panel reveal-left">
+                        <span class="section-subtitle">CONNECT</span>
+                        <h2 class="section-title">Let's Create Timeless Art</h2>
+                        <p class="contact-intro">Tell us a little bit about your story and the session you are hoping to plan.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <span class="detail-icon"><i class="fa-solid fa-location-dot"></i></span>
+                                <div>
+                                    <span class="detail-label">The Studio</span>
+                                    <span class="detail-value">124 Heirloom Lane, Suite 200, Boston, MA</span>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <span class="detail-icon"><i class="fa-solid fa-phone"></i></span>
+                                <div>
+                                    <span class="detail-label">Phone</span>
+                                    <span class="detail-value">(617) 555-8941</span>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <span class="detail-icon"><i class="fa-solid fa-envelope"></i></span>
+                                <div>
+                                    <span class="detail-label">Email</span>
+                                    <span class="detail-value">hello@twilightmemoriesphotography.com</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Google Maps Placeholder with Premium styling -->
+                        <div class="map-placeholder">
+                            <div class="map-overlay">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <span>Interactive Map Placeholder</span>
+                                <small>Boston Heirloom District</small>
+                            </div>
+                            <iframe src="about:blank" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form & Newsletter -->
+                    <div class="contact-form-panel reveal-right">
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <h3 class="form-title">Inquiry Form</h3>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-name">Your Name *</label>
+                                    <input type="text" id="contact-name" name="name" placeholder="First and last name" required>
+                                    <span class="error-msg">Please enter your name.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-email">Email Address *</label>
+                                    <input type="email" id="contact-email" name="email" placeholder="email@example.com" required>
+                                    <span class="error-msg">Please enter a valid email.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-phone">Phone Number</label>
+                                    <input type="tel" id="contact-phone" name="phone" placeholder="(123) 456-7890">
+                                </div>
+                                <div class="form-group">
+                                    <label for="session-type">Session Type *</label>
+                                    <select id="session-type" name="session_type" required>
+                                        <option value="" disabled selected>Select a session...</option>
+                                        <option value="newborn">Newborn Session</option>
+                                        <option value="milestone">Baby Milestone</option>
+                                        <option value="cake-smash">Cake Smash Celebration</option>
+                                        <option value="family">Outdoor Family</option>
+                                        <option value="other">Other / Inquiry</option>
+                                    </select>
+                                    <span class="error-msg">Please select a session type.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="due-date">Estimated Due Date / Child's Age</label>
+                                <input type="text" id="due-date" name="due_date" placeholder="e.g. October 2026 or 8 months old">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Tell Us About Your Vision *</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Share details, preferences, wardrobe needs, or questions..." required></textarea>
+                                <span class="error-msg">Please enter your message.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">Send Inquiry <i class="fa-solid fa-paper-plane"></i></button>
+                            <div class="form-status" id="contact-status"></div>
+                        </form>
+
+                        <!-- Newsletter Panel inside Form Area or below -->
+                        <div class="newsletter-card">
+                            <h4 class="newsletter-title">Subscribe to the Journal</h4>
+                            <p class="newsletter-text">Receive exclusive booking dates, styling tips, and seasonal updates directly to your inbox.</p>
+                            <form id="newsletter-form" class="newsletter-form" novalidate>
+                                <div class="newsletter-input-group">
+                                    <input type="email" id="newsletter-email" name="email" placeholder="Your email address" required aria-label="Newsletter email address">
+                                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                                </div>
+                                <span class="error-msg">Please enter a valid email address.</span>
+                                <div class="form-status" id="newsletter-status"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col-about">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-text text-white">Twilight Memories</span>
+                    <span class="logo-sub text-white-muted">PHOTOGRAPHY</span>
+                </a>
+                <p class="footer-desc text-white-muted">A boutique natural light photography studio dedicated to luxury custom-styled newborn, baby, and family art.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col-links">
+                <h4 class="footer-col-title">Quick Links</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#about">About Eleanor</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#portfolio">Portfolios</a></li>
+                    <li><a href="#pricing">Investment</a></li>
+                    <li><a href="#blog">Studio Journal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col-hours">
+                <h4 class="footer-col-title">Studio Hours</h4>
+                <ul class="footer-hours-list text-white-muted">
+                    <li><span>Mon - Fri:</span> <span>9:00 AM - 4:00 PM</span></li>
+                    <li><span>Saturday:</span> <span>By appointment only</span></li>
+                    <li><span>Sunday:</span> <span>Closed</span></li>
+                    <li><small>* In-studio newborn sessions are booked in morning light.</small></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container text-white-muted">
+                <p>&copy; 2026 Twilight Memories Photography. All Rights Reserved.</p>
+                <p>Designed with care by Antigravity Studio. | <a href="#">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
